@@ -1,9 +1,104 @@
 {
   "site": "胡志成",
   "domain": "guyuezhicheng.github.io",
-  "updated": "2026-11-30T09:01:02.639Z",
-  "count": 48,
+  "updated": "2026-12-01T02:29:09.224Z",
+  "count": 54,
   "posts": [
+    {
+      "slug": "aieng-day22",
+      "title": "Day 22 讲义与学术雷达 · 单链表 / 双链表",
+      "date": "2026-12-01",
+      "series": "AI 工程师培养计划",
+      "seriesNo": 15,
+      "summary": "P1 筑基 / W4 D1：增删查改、原地反转、Floyd 判环六个函数从零写；数组拿随机访问换插入便宜，链表反过来——动手术时手里得握着对的指针。",
+      "tags": [
+        "AI",
+        "工程师",
+        "C语言",
+        "数据结构",
+        "链表"
+      ],
+      "readMin": 20,
+      "url": "https://guyuezhicheng.github.io/writing#aieng-day22"
+    },
+    {
+      "slug": "fin-d13",
+      "title": "金融入门 15 天 · D13 风险分类",
+      "date": "2026-12-01",
+      "series": "金融入门 15 天",
+      "seriesNo": 13,
+      "summary": "亏钱不止一种亏法——还不上钱是信用风险，价格跌是市场风险，卖不掉变现难是流动性风险；分清类型才知道自己承担的是什么。",
+      "tags": [
+        "金融",
+        "入门",
+        "每日一课",
+        "风险"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#fin-d13"
+    },
+    {
+      "slug": "psy-l15",
+      "title": "心理学入门每日一讲 · 第 15 讲：观察学习",
+      "date": "2026-12-01",
+      "series": "心理学入门每日一讲",
+      "seriesNo": 15,
+      "summary": "2026年12月1日 · 第 15 讲 / 共 36 讲 · 阶段三：经验如何改变我们；不用亲自试，光看别人怎么做就学会——而「看着像自己的人做到」比「天才做到」更能推动你。",
+      "tags": [
+        "心理学",
+        "入门",
+        "每日一讲"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#psy-l15"
+    },
+    {
+      "slug": "aieng-day21",
+      "title": "Day 21 讲义与学术雷达 · 复盘 + 周测：第一次性能测量",
+      "date": "2026-11-30",
+      "series": "AI 工程师培养计划",
+      "seriesNo": 14,
+      "summary": "P1 筑基 / W3 D7：计时 1 亿次循环，改编译优化级别作对比——第一次把「快多少」测成能复现的数字，顺便拆穿只看时间的错觉。",
+      "tags": [
+        "AI",
+        "工程师",
+        "C语言",
+        "性能优化",
+        "编译"
+      ],
+      "readMin": 22,
+      "url": "https://guyuezhicheng.github.io/writing#aieng-day21"
+    },
+    {
+      "slug": "fin-d12",
+      "title": "金融入门 15 天 · D12 利率与货币政策",
+      "date": "2026-11-30",
+      "series": "金融入门 15 天",
+      "seriesNo": 12,
+      "summary": "利率就是借钱的价钱，货币政策就是央行拧这个价钱的旋钮——经济冷就调低、多放钱，经济热就调高、少放钱。",
+      "tags": [
+        "金融",
+        "入门",
+        "每日一课"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#fin-d12"
+    },
+    {
+      "slug": "psy-l14",
+      "title": "心理学入门每日一讲 · 第 14 讲：操作性条件作用",
+      "date": "2026-11-30",
+      "series": "心理学入门每日一讲",
+      "seriesNo": 14,
+      "summary": "2026年11月30日 · 第 14 讲 / 共 36 讲 · 阶段三：经验如何改变我们；行为在前、后果在后，强化让行为变多，惩罚让行为变少，可变比率最难消退。",
+      "tags": [
+        "心理学",
+        "入门",
+        "每日一讲"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#psy-l14"
+    },
     {
       "slug": "aieng-day19",
       "title": "Day 19 讲义与学术雷达 · 栈帧、函数调用约定、GDB 单步",

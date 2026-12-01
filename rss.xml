@@ -5,7 +5,72 @@
     <link>https://guyuezhicheng.github.io</link>
     <description>武昌工学院信息工程学院计算机科学与技术专业，全栈开发 / HarmonyOS 应用开发。这里放项目、文章和正在做的事。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:01:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:29:09 GMT</lastBuildDate>
+    <item>
+      <title>Day 22 讲义与学术雷达 · 单链表 / 双链表</title>
+      <link>https://guyuezhicheng.github.io/writing#aieng-day22</link>
+      <guid isPermaLink="false">https://guyuezhicheng.github.io/posts/aieng-day22</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>P1 筑基 / W4 D1：增删查改、原地反转、Floyd 判环六个函数从零写；数组拿随机访问换插入便宜，链表反过来——动手术时手里得握着对的指针。</description>
+      <category>AI</category>
+      <category>工程师</category>
+      <category>C语言</category>
+      <category>数据结构</category>
+      <category>链表</category>
+    </item>
+    <item>
+      <title>金融入门 15 天 · D13 风险分类</title>
+      <link>https://guyuezhicheng.github.io/writing#fin-d13</link>
+      <guid isPermaLink="false">https://guyuezhicheng.github.io/posts/fin-d13</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>亏钱不止一种亏法——还不上钱是信用风险，价格跌是市场风险，卖不掉变现难是流动性风险；分清类型才知道自己承担的是什么。</description>
+      <category>金融</category>
+      <category>入门</category>
+      <category>每日一课</category>
+      <category>风险</category>
+    </item>
+    <item>
+      <title>心理学入门每日一讲 · 第 15 讲：观察学习</title>
+      <link>https://guyuezhicheng.github.io/writing#psy-l15</link>
+      <guid isPermaLink="false">https://guyuezhicheng.github.io/posts/psy-l15</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026年12月1日 · 第 15 讲 / 共 36 讲 · 阶段三：经验如何改变我们；不用亲自试，光看别人怎么做就学会——而「看着像自己的人做到」比「天才做到」更能推动你。</description>
+      <category>心理学</category>
+      <category>入门</category>
+      <category>每日一讲</category>
+    </item>
+    <item>
+      <title>Day 21 讲义与学术雷达 · 复盘 + 周测：第一次性能测量</title>
+      <link>https://guyuezhicheng.github.io/writing#aieng-day21</link>
+      <guid isPermaLink="false">https://guyuezhicheng.github.io/posts/aieng-day21</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>P1 筑基 / W3 D7：计时 1 亿次循环，改编译优化级别作对比——第一次把「快多少」测成能复现的数字，顺便拆穿只看时间的错觉。</description>
+      <category>AI</category>
+      <category>工程师</category>
+      <category>C语言</category>
+      <category>性能优化</category>
+      <category>编译</category>
+    </item>
+    <item>
+      <title>金融入门 15 天 · D12 利率与货币政策</title>
+      <link>https://guyuezhicheng.github.io/writing#fin-d12</link>
+      <guid isPermaLink="false">https://guyuezhicheng.github.io/posts/fin-d12</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>利率就是借钱的价钱，货币政策就是央行拧这个价钱的旋钮——经济冷就调低、多放钱，经济热就调高、少放钱。</description>
+      <category>金融</category>
+      <category>入门</category>
+      <category>每日一课</category>
+    </item>
+    <item>
+      <title>心理学入门每日一讲 · 第 14 讲：操作性条件作用</title>
+      <link>https://guyuezhicheng.github.io/writing#psy-l14</link>
+      <guid isPermaLink="false">https://guyuezhicheng.github.io/posts/psy-l14</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>2026年11月30日 · 第 14 讲 / 共 36 讲 · 阶段三：经验如何改变我们；行为在前、后果在后，强化让行为变多，惩罚让行为变少，可变比率最难消退。</description>
+      <category>心理学</category>
+      <category>入门</category>
+      <category>每日一讲</category>
+    </item>
     <item>
       <title>Day 19 讲义与学术雷达 · 栈帧、函数调用约定、GDB 单步</title>
       <link>https://guyuezhicheng.github.io/writing#aieng-day19</link>
