@@ -1,9 +1,105 @@
 {
   "site": "胡志成",
   "domain": "guyuezhicheng.github.io",
-  "updated": "2026-12-01T02:29:09.224Z",
-  "count": 54,
+  "updated": "2026-12-03T05:52:34.703Z",
+  "count": 60,
   "posts": [
+    {
+      "slug": "aieng-day24",
+      "title": "Day 24 讲义与学术雷达 · 时间/空间复杂度、大 O",
+      "date": "2026-12-03",
+      "series": "AI 工程师培养计划",
+      "seriesNo": 17,
+      "summary": "前两天手搓了链表、栈和队列，今天给代码标价：同一件事两种写法，n 一小几乎没差别，n 一大差出几百倍，大 O 就是描述这个差别的语言。",
+      "tags": [
+        "AI",
+        "工程师",
+        "C语言",
+        "数据结构",
+        "复杂度"
+      ],
+      "readMin": 20,
+      "url": "https://guyuezhicheng.github.io/writing#aieng-day24"
+    },
+    {
+      "slug": "fin-d15",
+      "title": "金融入门 15 天 · D15 防骗与总复盘",
+      "date": "2026-12-03",
+      "series": "金融入门 15 天",
+      "seriesNo": 15,
+      "summary": "最后一课，把骗局套路和这 15 天的知识串起来——凡是「高收益 + 催你马上转账/寄黄金/下载陌生 App」的，基本都是坑；守住钱比多赚几个点重要。",
+      "tags": [
+        "金融",
+        "入门",
+        "每日一课",
+        "防骗"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#fin-d15"
+    },
+    {
+      "slug": "psy-l17",
+      "title": "心理学入门每日一讲 · 第 17 讲：遗忘曲线与记忆的不可靠",
+      "date": "2026-12-03",
+      "series": "心理学入门每日一讲",
+      "seriesNo": 17,
+      "summary": "2026年12月3日 · 第 17 讲 / 共 36 讲 · 阶段三：经验如何改变我们；忘得快不等于没学会，记得牢也不等于记得对。",
+      "tags": [
+        "心理学",
+        "入门",
+        "每日一讲"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#psy-l17"
+    },
+    {
+      "slug": "aieng-day23",
+      "title": "Day 23 讲义与学术雷达 · 栈与队列（数组版 + 链表版）",
+      "date": "2026-12-02",
+      "series": "AI 工程师培养计划",
+      "seriesNo": 16,
+      "summary": "W4 数据结构周：用链表那套指针手艺做栈和队列，第一次把接口当主角——同一段调用代码，底层换数组或换链表，一行不用改。",
+      "tags": [
+        "AI",
+        "工程师",
+        "C语言",
+        "数据结构",
+        "栈与队列"
+      ],
+      "readMin": 20,
+      "url": "https://guyuezhicheng.github.io/writing#aieng-day23"
+    },
+    {
+      "slug": "fin-d14",
+      "title": "金融入门 15 天 · D14 分散·杠杆·回撤",
+      "date": "2026-12-02",
+      "series": "金融入门 15 天",
+      "seriesNo": 14,
+      "summary": "分散是把单个东西出事的伤害摊薄，杠杆是借钱把涨跌同时放大，回撤是从最高点掉下来最难受的那一段——搞懂这三个，才知道账户为什么这么颠。",
+      "tags": [
+        "金融",
+        "入门",
+        "每日一课",
+        "风险"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#fin-d14"
+    },
+    {
+      "slug": "psy-l16",
+      "title": "心理学入门每日一讲 · 第 16 讲：记忆三阶段",
+      "date": "2026-12-02",
+      "series": "心理学入门每日一讲",
+      "seriesNo": 16,
+      "summary": "2026年12月2日 · 第 16 讲 / 共 36 讲 · 阶段三：经验如何改变我们；记忆不是整块存进去，而是编码、存储、提取三道关，哪关掉了链子都觉得「记性差」。",
+      "tags": [
+        "心理学",
+        "入门",
+        "每日一讲"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#psy-l16"
+    },
     {
       "slug": "aieng-day22",
       "title": "Day 22 讲义与学术雷达 · 单链表 / 双链表",
