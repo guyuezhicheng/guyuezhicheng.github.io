@@ -5,7 +5,18 @@
     <link>https://guyuezhicheng.github.io</link>
     <description>武昌工学院信息工程学院计算机科学与技术专业，全栈开发 / HarmonyOS 应用开发。这里放项目、文章和正在做的事。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:23:22 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:13:45 GMT</lastBuildDate>
+    <item>
+      <title>AI 笔记：Agent 里那个 Auto，到底怎么选模型的？</title>
+      <link>https://guyuezhicheng.github.io/writing#agent-auto-router</link>
+      <guid isPermaLink="false">https://guyuezhicheng.github.io/posts/agent-auto-router</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Agent 里的 Auto 怎么判断用哪个模型？从决策信号、分类器与级联两种机制，到三档优化模式，再到会话内换模型的坑，一次拆清楚。</description>
+      <category>AI</category>
+      <category>Agent</category>
+      <category>模型路由</category>
+      <category>Auto</category>
+    </item>
     <item>
       <title>Day 24 讲义与学术雷达 · 时间/空间复杂度、大 O</title>
       <link>https://guyuezhicheng.github.io/writing#aieng-day24</link>

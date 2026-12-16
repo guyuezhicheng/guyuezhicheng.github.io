@@ -1,9 +1,25 @@
 {
   "site": "胡志成",
   "domain": "guyuezhicheng.github.io",
-  "updated": "2026-12-15T03:23:21.953Z",
-  "count": 60,
+  "updated": "2026-12-16T06:13:44.746Z",
+  "count": 61,
   "posts": [
+    {
+      "slug": "agent-auto-router",
+      "title": "AI 笔记：Agent 里那个 Auto，到底怎么选模型的？",
+      "date": "2026-12-16",
+      "series": "AI 笔记",
+      "seriesNo": 2,
+      "summary": "Agent 里的 Auto 怎么判断用哪个模型？从决策信号、分类器与级联两种机制，到三档优化模式，再到会话内换模型的坑，一次拆清楚。",
+      "tags": [
+        "AI",
+        "Agent",
+        "模型路由",
+        "Auto"
+      ],
+      "readMin": 6,
+      "url": "https://guyuezhicheng.github.io/writing#agent-auto-router"
+    },
     {
       "slug": "aieng-day24",
       "title": "Day 24 讲义与学术雷达 · 时间/空间复杂度、大 O",
